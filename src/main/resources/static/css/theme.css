@@ -1,0 +1,232 @@
+:root {
+    --pf-navy: #0B1F3A;
+    --pf-navy-light: #13294B;
+    --pf-gold: #D4A537;
+    --pf-gold-light: #E8C766;
+    --pf-gray: #6C7A89;
+    --pf-bg: #F4F6F9;
+    --pf-white: #FFFFFF;
+    --pf-radius: 12px;
+    --pf-shadow: 0 8px 24px rgba(11, 31, 58, 0.12);
+}
+
+body {
+    background: var(--pf-bg);
+    font-family: 'Segoe UI', 'Poppins', Arial, sans-serif;
+    color: var(--pf-navy);
+}
+
+/* --- Barre de navigation --- */
+.navbar-performics {
+    background: linear-gradient(135deg, var(--pf-navy) 0%, var(--pf-navy-light) 100%);
+    box-shadow: var(--pf-shadow);
+    padding: 0.9rem 1.5rem;
+}
+
+.navbar-performics .brand {
+    color: var(--pf-gold);
+    font-weight: 700;
+    font-size: 1.3rem;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+}
+
+.navbar-performics .brand span {
+    color: var(--pf-white);
+}
+
+.navbar-performics .nav-link-custom {
+    color: rgba(255,255,255,0.85);
+    text-decoration: none;
+    margin-left: 1.2rem;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.navbar-performics .nav-link-custom:hover {
+    color: var(--pf-gold-light);
+}
+
+/* --- Cartes d'authentification --- */
+.auth-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--pf-navy) 0%, var(--pf-navy-light) 55%, #1c3a63 100%);
+    padding: 2rem 1rem;
+}
+
+.auth-card {
+    background: var(--pf-white);
+    border-radius: var(--pf-radius);
+    box-shadow: var(--pf-shadow);
+    overflow: hidden;
+    max-width: 460px;
+    width: 100%;
+}
+
+.auth-card-header {
+    background: linear-gradient(135deg, var(--pf-navy) 0%, var(--pf-navy-light) 100%);
+    padding: 2rem 2rem 1.5rem;
+    text-align: center;
+}
+
+.auth-card-header .school-name {
+    color: var(--pf-gold);
+    font-weight: 800;
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.auth-card-header .school-tagline {
+    color: rgba(255,255,255,0.75);
+    font-size: 0.85rem;
+    margin-top: 0.3rem;
+}
+
+.auth-card-body {
+    padding: 2rem;
+}
+
+.pf-form-label {
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: var(--pf-navy);
+    margin-bottom: 0.4rem;
+}
+
+.pf-form-control {
+    border: 1.5px solid #E1E5EB;
+    border-radius: 8px;
+    padding: 0.65rem 0.9rem;
+    font-size: 0.95rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.pf-form-control:focus {
+    border-color: var(--pf-gold);
+    box-shadow: 0 0 0 3px rgba(212, 165, 55, 0.15);
+    outline: none;
+}
+
+.btn-pf-primary {
+    background: linear-gradient(135deg, var(--pf-gold) 0%, var(--pf-gold-light) 100%);
+    border: none;
+    color: var(--pf-navy);
+    font-weight: 700;
+    padding: 0.7rem 1rem;
+    border-radius: 8px;
+    width: 100%;
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.btn-pf-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(212, 165, 55, 0.35);
+    color: var(--pf-navy);
+}
+
+.auth-footer-link {
+    text-align: center;
+    margin-top: 1.3rem;
+    font-size: 0.9rem;
+    color: var(--pf-gray);
+}
+
+.auth-footer-link a {
+    color: var(--pf-navy);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.auth-footer-link a:hover {
+    color: var(--pf-gold);
+}
+
+.pf-alert {
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    font-size: 0.88rem;
+    margin-bottom: 1rem;
+}
+
+.pf-alert-danger {
+    background: #FDECEC;
+    color: #C0392B;
+    border: 1px solid #F5C6C6;
+}
+
+.pf-alert-success {
+    background: #E9F7EF;
+    color: #1E8449;
+    border: 1px solid #B7E4C7;
+}
+
+/* --- Page d'accueil --- */
+.hero-section {
+    background: linear-gradient(135deg, var(--pf-navy) 0%, var(--pf-navy-light) 100%);
+    color: var(--pf-white);
+    padding: 4rem 2rem;
+    border-radius: var(--pf-radius);
+    margin: 2rem;
+    text-align: center;
+}
+
+.hero-section h1 {
+    color: var(--pf-gold);
+    font-weight: 800;
+}
+
+.dashboard-card {
+    background: var(--pf-white);
+    border-radius: var(--pf-radius);
+    box-shadow: var(--pf-shadow);
+    padding: 1.8rem;
+    text-align: center;
+    transition: transform 0.2s;
+    border-top: 4px solid var(--pf-gold);
+}
+
+.dashboard-card:hover {
+    transform: translateY(-4px);
+}
+
+.pf-page-container { padding: 2rem; max-width: 1100px; margin: 0 auto; }
+.pf-page-title { color: var(--pf-navy); font-weight: 800; margin-bottom: 1.5rem; }
+.pf-table-card { background: var(--pf-white); border-radius: var(--pf-radius); box-shadow: var(--pf-shadow); overflow: hidden; }
+.pf-table { width: 100%; border-collapse: collapse; }
+.pf-table th { background: var(--pf-navy); color: var(--pf-gold); padding: 0.9rem 1rem; text-align: left; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.5px; }
+.pf-table td { padding: 0.85rem 1rem; border-bottom: 1px solid #EEF1F5; font-size: 0.92rem; }
+.pf-table tr:last-child td { border-bottom: none; }
+.pf-table tr:hover { background: #FAFBFD; }
+.btn-pf-outline { border: 1.5px solid var(--pf-navy); color: var(--pf-navy); background: transparent; border-radius: 6px; padding: 0.35rem 0.8rem; font-size: 0.85rem; font-weight: 600; text-decoration: none; }
+.btn-pf-outline:hover { background: var(--pf-navy); color: var(--pf-white); }
+.btn-pf-danger { border: 1.5px solid #C0392B; color: #C0392B; background: transparent; border-radius: 6px; padding: 0.35rem 0.8rem; font-size: 0.85rem; font-weight: 600; text-decoration: none; }
+.btn-pf-danger:hover { background: #C0392B; color: var(--pf-white); }
+.btn-pf-add { background: var(--pf-gold); color: var(--pf-navy); font-weight: 700; padding: 0.6rem 1.3rem; border-radius: 8px; text-decoration: none; display: inline-block; }
+.btn-pf-add:hover { background: var(--pf-gold-light); color: var(--pf-navy); }
+
+.footer-performics {
+    background: var(--pf-navy);
+    color: rgba(255,255,255,0.75);
+    padding: 1.5rem 2rem;
+    margin-top: 3rem;
+    text-align: center;
+    font-size: 0.85rem;
+}
+
+.footer-performics .footer-brand {
+    color: var(--pf-gold);
+    font-weight: 700;
+}
+
+.footer-performics a {
+    color: rgba(255,255,255,0.75);
+    text-decoration: none;
+}
+
+.footer-performics a:hover {
+    color: var(--pf-gold-light);
+}

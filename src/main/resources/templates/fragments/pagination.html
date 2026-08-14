@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<nav th:fragment="pagination(page, baseUrl)" th:if="${page.totalPages > 1}" class="d-flex justify-content-center gap-2 my-3">
+    <a th:each="i : ${#numbers.sequence(0, page.totalPages - 1)}"
+       th:href="@{${baseUrl}(page=${i})}"
+       th:text="${i + 1}"
+       th:classappend="${i == page.number} ? ' btn-pf-primary' : ' btn-pf-outline'"
+       style="min-width:2.2rem; text-align:center; padding:.35rem .6rem; border-radius:6px; text-decoration:none; font-size:.85rem;"></a>
+</nav>
+</body>
+</html>

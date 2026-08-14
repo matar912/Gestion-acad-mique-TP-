@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<body>
+<nav th:fragment="navbar" class="navbar-performics d-flex justify-content-between align-items-center flex-wrap">
+    <a href="/" class="brand">PERFORMICS <span>| Gestion Académique</span></a>
+    <div>
+        <a href="/" class="nav-link-custom" sec:authorize="hasRole('ADMIN')">Dashboard Admin</a>
+        <a href="/dashboard/enseignant" class="nav-link-custom" sec:authorize="hasRole('ENSEIGNANT')">Mon Enseignement</a>
+        <a href="/dashboard/etudiant" class="nav-link-custom" sec:authorize="hasRole('ETUDIANT')">Mon Espace</a>
+        <a href="/classes" class="nav-link-custom" sec:authorize="hasRole('ADMIN')">Classes</a>
+        <a href="/cours" class="nav-link-custom" sec:authorize="hasRole('ADMIN')">Cours</a>
+        <a href="/utilisateurs/etudiants" class="nav-link-custom" sec:authorize="hasRole('ADMIN')">Étudiants inscrits</a>
+        <a href="/utilisateurs/enseignants" class="nav-link-custom" sec:authorize="hasRole('ADMIN')">Enseignants</a>
+        <a href="/inscriptions" class="nav-link-custom" sec:authorize="hasRole('ADMIN')">Inscriptions</a>
+        <a href="/notes" class="nav-link-custom" sec:authorize="hasAnyRole('ADMIN','ENSEIGNANT')">Notes</a>
+        <a href="/logout" class="nav-link-custom ms-2" style="background:rgba(255,255,255,0.15);padding:.35rem .8rem;border-radius:6px;">Déconnexion</a>
+    </div>
+</nav>
+</body>
+</html>

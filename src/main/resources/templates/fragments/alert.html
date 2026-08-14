@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<div th:fragment="alert" th:if="${success != null or error != null}" style="margin: 1rem 2rem 0;">
+    <div th:if="${success}" class="pf-alert pf-alert-success" th:text="${success}"></div>
+    <div th:if="${error}" class="pf-alert pf-alert-danger" th:text="${error}"></div>
+</div>
+</body>
+</html>
